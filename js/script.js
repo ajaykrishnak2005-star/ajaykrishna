@@ -243,7 +243,8 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 
-    // 10. Contact Form (Demo)
+    // 10. Contact Form (Demo) - DISABLED to allow actual submission
+    /*
     const form = document.querySelector('.contact-form');
     form.addEventListener('submit', (e) => {
         e.preventDefault();
@@ -260,5 +261,6 @@ document.addEventListener('DOMContentLoaded', () => {
             alert('Message simulated sent! Connect backend for real functionality.');
         }, 3000);
     });
+    */
 
 });
